@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carlos Pensa — Android Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="Carlos Javier Torres Pensa — Android Developer Sr con más de 8 años de experiencia. Kotlin, Clean Architecture, Banco Galicia.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Carlos Javier Torres Pensa">
+  <meta name="keywords" content="Carlos Pensa, Android Developer, Kotlin, GitHub, Play Store, Banco Galicia">
+  <link rel="canonical" href="https://pensa.com.ar/">
+  <meta property="og:title" content="Carlos Pensa — Android Developer">
+  <meta property="og:description" content="Android Developer Sr. Kotlin, Clean Architecture, Banco Galicia.">
+  <meta property="og:image" content="https://pensa.com.ar/linkedin.jpg">
+  <meta property="og:url" content="https://pensa.com.ar">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Carlos Pensa — Android Developer">
+  <meta name="twitter:description" content="Android Developer Sr. Kotlin, Clean Architecture, Banco Galicia.">
+  <meta name="twitter:image" content="https://pensa.com.ar/linkedin.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Carlos Javier Torres Pensa",
+    "url": "https://pensa.com.ar",
+    "jobTitle": "Android Developer Sr",
+    "sameAs": [
+      "https://www.linkedin.com/in/carlospensa/",
+      "https://play.google.com/store/apps/developer?id=Pensa",
+      "https://github.com/CarolusX74"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --bg2: #141414;
+      --bg3: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --text-muted: #777;
+      --accent: #3ddc84;
+      --accent2: #7f52ff;
+      --accent-dim: rgba(61, 220, 132, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+      height: 56px;
+      background: rgba(13,13,13,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ── SECTIONS ── */
+    section { padding: 6rem 2rem; max-width: 860px; margin: 0 auto; }
+
+    /* ── HERO ── */
+    #hero {
+      padding-top: 10rem;
+      padding-bottom: 5rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero-tag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.2rem;
+    }
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 2.5rem;
+    }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      font-size: 0.82rem;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+    }
+    .btn-primary:hover { background: #52e899; }
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: #555; background: var(--bg3); }
+
+    /* ── DIVIDER ── */
+    .divider {
+      height: 1px;
+      background: var(--border);
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--accent);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+    }
+
+    /* ── EXPERIENCE ── */
+    .exp-list { display: flex; flex-direction: column; gap: 0; }
+    .exp-item {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 0 2rem;
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+    }
+    .exp-item:last-child { border-bottom: 1px solid var(--border); }
+    .exp-date {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding-top: 3px;
+    }
+    .exp-role { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .exp-company {
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .exp-desc { font-size: 0.88rem; color: var(--text-muted); }
+    .exp-apps { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+    .exp-app-link {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      padding: 3px 10px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .exp-app-link:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* ── PROJECTS GRID ── */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .project-card {
+      background: var(--bg);
+      padding: 1.6rem;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: background 0.2s;
+    }
+    .project-card:hover { background: var(--bg3); }
+    .project-tag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.65rem;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .project-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .project-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ── APPS ── */
+    .apps-list { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .app-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg);
+      padding: 1.2rem 1.6rem;
+      text-decoration: none;
+      color: var(--text);
+      transition: background 0.2s;
+      gap: 1rem;
+    }
+    .app-item:hover { background: var(--bg3); }
+    .app-name { font-weight: 600; font-size: 0.9rem; }
+    .app-desc { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.15rem; }
+    .app-arrow {
+      color: var(--text-muted);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    /* ── STACK ── */
+    .stack-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .tag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+    .tag.hi { border-color: var(--accent); color: var(--accent); }
+
+    /* ── LINKS FOOTER ── */
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      text-align: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      nav { padding: 0 1rem; }
+      .nav-links { gap: 1.2rem; }
+      section { padding: 5rem 1.2rem; }
+      .exp-item { grid-template-columns: 1fr; gap: 0.3rem 0; }
+      .exp-date { padding-top: 0; }
+    }
+
+    /* ── FADE IN ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .fade { animation: fadeUp 0.6s ease both; }
+    .fade-1 { animation-delay: 0.05s; }
+    .fade-2 { animation-delay: 0.15s; }
+    .fade-3 { animation-delay: 0.25s; }
+    .fade-4 { animation-delay: 0.35s; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="#">carlos pensa</a>
+    <ul class="nav-links">
+      <li><a href="#experiencia">Exp</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#apps">Apps</a></li>
+      <li><a href="#stack">Stack</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <p class="hero-tag fade fade-1">Android Developer Sr · Buenos Aires</p>
+    <h1 class="fade fade-2">Carlos Javier<br>Torres Pensa</h1>
+    <p class="hero-sub fade fade-3">
+      Más de 8 años desarrollando apps Android en Kotlin. Actualmente en <strong>Banco Galicia</strong> como Sr. Specialist y Referente. En paralelo construyo proyectos propios y los abro a la comunidad.
+    </p>
+    <div class="hero-links fade fade-4">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/carlospensa/" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.327-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+      <a class="btn btn-outline" href="https://github.com/CarolusX74" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a class="btn btn-outline" href="https://play.google.com/store/apps/developer?id=Pensa" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.24.99.2l12.45-12.45L12.56 7.5 3.18 23.76zm17.12-10.57-3.22-1.84-3.62 3.62 3.62 3.62 3.24-1.85c.92-.53.92-1.93-.02-2.55zm-17.1-9.95-.01.01C2.62.96 2 1.7 2 2.72v18.56c0 1.02.62 1.76 1.19 2.47L14.98 12 3.2 3.24z"/></svg>
+        Play Store
+      </a>
+      <a class="btn btn-outline" href="https://pensa.ar" target="_blank" rel="noopener">🌐 pensa.ar</a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EXPERIENCIA -->
+  <section id="experiencia">
+    <p class="section-label">Experiencia</p>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <span class="exp-date">2024 – presente</span>
+        <div>
+          <div class="exp-role">Sr. Specialist Android Developer</div>
+          <div class="exp-company">Banco Galicia</div>
+          <div class="exp-desc">Referente técnico Android. Tribu Omnichannel · Squad Evolución Digital Apps. App Banco Galicia.</div>
+          <div class="exp-apps">
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.mosync.app_Banco_Galicia&hl=es_AR" target="_blank" rel="noopener">↗ Banco Galicia (minorista)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <span class="exp-date">2022 – 2024</span>
+        <div>
+          <div class="exp-role">Android Developer Sr | Referente</div>
+          <div class="exp-company">Perficient Latin America → Banco Itaú Uruguay</div>
+          <div class="exp-desc">Referente técnico en dos comunidades. Apps: Itaú Link Empresas, Pagos Banred, BBVA Uruguay, OCA Blue, Scotia Pagos, Pagos Santander.</div>
+          <div class="exp-apps">
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.uy.itau.appile&hl=es_UY" target="_blank" rel="noopener">↗ Itaú Link Empresas</a>
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.banred.android&hl=es_AR" target="_blank" rel="noopener">↗ Pagos Banred</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <span class="exp-date">2020 – 2022</span>
+        <div>
+          <div class="exp-role">Android Developer Sr | Referente + Entrevistador Técnico</div>
+          <div class="exp-company">Flux IT → Banco Galicia</div>
+          <div class="exp-desc">Referente Android en Tribu Omnichannel. Apps: Banco Galicia, Galicia Office Empresas.</div>
+          <div class="exp-apps">
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.mosync.app_Banco_Galicia&hl=es_AR" target="_blank" rel="noopener">↗ Banco Galicia (minorista)</a>
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.galicia.otp&hl=es_AR" target="_blank" rel="noopener">↗ Galicia Office (mayorista)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <span class="exp-date">2018 – 2020</span>
+        <div>
+          <div class="exp-role">Android Developer SSr</div>
+          <div class="exp-company">Globant</div>
+          <div class="exp-desc">Studio Future of Organizations. Producto: BetterMe by StarmeUp.</div>
+          <div class="exp-apps">
+            <a class="exp-app-link" href="https://play.google.com/store/apps/details?id=com.globant.sop.starmeupfeedback&hl=en_US" target="_blank" rel="noopener">↗ BetterMe by StarmeUp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <span class="exp-date">2019 – presente</span>
+        <div>
+          <div class="exp-role">Full Stack Developer / CEO</div>
+          <div class="exp-company">Pensa Software</div>
+          <div class="exp-desc">Proyectos propios: infraestructura, apps móviles, herramientas web abiertas a la comunidad.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROYECTOS WEB -->
+  <section id="proyectos">
+    <p class="section-label">Proyectos web</p>
+    <div class="projects-grid">
+
+      <a class="project-card" href="https://github.com/pensados/sentinelx-core" target="_blank" rel="noopener">
+        <span class="project-tag">Open Source · MCP</span>
+        <span class="project-name">SentinelX</span>
+        <span class="project-desc">API/agente que conecta servidores Ubuntu con clientes MCP como Claude.ai o ChatGPT. Control de servidor en lenguaje natural.</span>
+      </a>
+
+      <a class="project-card" href="https://drop.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Servicio · Open Source</span>
+        <span class="project-name">Drop</span>
+        <span class="project-desc">Servicio instantáneo de file drop. Subís un archivo, obtenés una URL pública temporal. Sin cuentas, expiración automática, modo one-shot opcional.</span>
+      </a>
+
+      <a class="project-card" href="https://cursos.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Educación</span>
+        <span class="project-name">Cursos Android</span>
+        <span class="project-desc">Cursos de desarrollo Android con Kotlin. Material propio.</span>
+      </a>
+
+      <a class="project-card" href="https://jsonparser.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Herramienta</span>
+        <span class="project-name">JSON Parser</span>
+        <span class="project-desc">Parser con resaltado de sintaxis y opción de compartir el JSON por URL.</span>
+      </a>
+
+      <a class="project-card" href="https://buenasfrases.com" target="_blank" rel="noopener">
+        <span class="project-tag">Contenido</span>
+        <span class="project-name">Buenas Frases</span>
+        <span class="project-desc">Colección de frases célebres. También disponible como app en Play Store.</span>
+      </a>
+
+      <a class="project-card" href="https://venezuela.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Cultura</span>
+        <span class="project-name">Modismos venezolanos</span>
+        <span class="project-desc">Diccionario de expresiones y modismos venezolanos.</span>
+      </a>
+
+      <a class="project-card" href="https://metroid.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Retro · Juegos</span>
+        <span class="project-name">RetroHub</span>
+        <span class="project-desc">Juegos retro jugables en el navegador. NES, N64, PSX. Homenaje a Metroid Prime.</span>
+      </a>
+
+      <a class="project-card" href="https://adbvortex.pensa.ar" target="_blank" rel="noopener">
+        <span class="project-tag">Plugin · Android Studio</span>
+        <span class="project-name">AdbVortex</span>
+        <span class="project-desc">Plugin para IntelliJ / Android Studio que comparte la conexión de tu PC con un dispositivo Android vía ADB. Ideal para testear APIs y entornos locales sin acceso público.</span>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- APPS -->
+  <section id="apps">
+    <p class="section-label">Apps en Play Store</p>
+    <div class="apps-list">
+
+      <a class="app-item" href="https://play.google.com/store/apps/details?id=ar.pensa.githubreviewer" target="_blank" rel="noopener">
+        <div>
+          <div class="app-name">GitHub Reviewer</div>
+          <div class="app-desc">Cliente móvil para revisar repos y pull requests de GitHub</div>
+        </div>
+        <span class="app-arrow">↗</span>
+      </a>
+
+      <a class="app-item" href="https://play.google.com/store/apps/details?id=com.torrancio.buenasfrases" target="_blank" rel="noopener">
+        <div>
+          <div class="app-name">Buenas Frases</div>
+          <div class="app-desc">Frases célebres de pensadores, escritores y científicos</div>
+        </div>
+        <span class="app-arrow">↗</span>
+      </a>
+
+      <a class="app-item" href="https://play.google.com/store/apps/details?id=ar.com.pensa.dniscanner" target="_blank" rel="noopener">
+        <div>
+          <div class="app-name">DNI Scanner</div>
+          <div class="app-desc">Escáner de DNI argentino con lectura de código de barras</div>
+        </div>
+        <span class="app-arrow">↗</span>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- STACK -->
+  <section id="stack">
+    <p class="section-label">Stack</p>
+    <div class="stack-grid">
+      <span class="tag hi">Kotlin</span>
+      <span class="tag hi">Android</span>
+      <span class="tag hi">Clean Architecture</span>
+      <span class="tag hi">Jetpack Compose</span>
+      <span class="tag">Java</span>
+      <span class="tag">Coroutines</span>
+      <span class="tag">Hilt / DI</span>
+      <span class="tag">Room</span>
+      <span class="tag">Retrofit</span>
+      <span class="tag">MVVM</span>
+      <span class="tag">FastAPI</span>
+      <span class="tag">Python</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Nginx</span>
+      <span class="tag">Linux</span>
+      <span class="tag">CI/CD</span>
+      <span class="tag">Jenkins</span>
+      <span class="tag">WireGuard</span>
+      <span class="tag">Cloudflare</span>
+    </div>
+
+    <div class="links-row">
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/carlospensa/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/CarolusX74" target="_blank" rel="noopener">GitHub personal</a>
+      <a class="btn btn-outline" href="https://github.com/pensados" target="_blank" rel="noopener">GitHub PensaDOS</a>
+      <a class="btn btn-outline" href="https://pensa.ar" target="_blank" rel="noopener">pensa.ar</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Carlos Javier Torres Pensa · pensa.com.ar
+  </footer>
+
+</body>
+</html>

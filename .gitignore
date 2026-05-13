@@ -1,0 +1,15 @@
+# Editor backups (sentinel_edit leaves these on failed transactions)
+*.bak.*
+*.bak
+
+# Historical backups predating git
+*.old
+index.html.old
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Editor scratch
+*.swp
+*~

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pensa.com.ar/sitemap.xml
